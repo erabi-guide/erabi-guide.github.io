@@ -61,8 +61,16 @@ li{margin:.25rem 0}
 
 /* note box */
 .note{background:var(--green-pale);border:1px solid #b9dcd1;border-radius:6px;padding:.9rem 1.1rem;margin:1.5rem 0}
-.note strong{display:block;margin-bottom:.3rem;background:none;color:var(--green-deep)}
+.note > strong{display:block;margin-bottom:.3rem;background:none;color:var(--green-deep)}
 .note p:last-child,.note ul:last-child{margin-bottom:0}
+
+/* related articles */
+.related{margin-top:3rem}
+.related ul{margin:0 0 1rem;padding:0;list-style:none}
+.related li{margin:0 0 .6rem;padding:.7rem .9rem;border:1px solid var(--line);border-radius:6px;background:#fff}
+.related li a{font-weight:700;text-decoration:none}
+.related li a:hover{text-decoration:underline}
+.related p{margin:0;font-size:.9375rem}
 
 /* tables */
 .table-wrap{overflow-x:auto;margin:1rem 0 .6rem;border:1px solid var(--line)}
