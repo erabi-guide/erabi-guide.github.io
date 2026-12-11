@@ -13,6 +13,7 @@
 <a class="skip" href="#main">本文へ移動</a>
 <header class="site"><div class="wrap">
 <a class="logo" href="index.html">選び方ガイド</a>
+<form class="hsearch" action="index.html#latest" method="get" role="search" aria-label="記事の検索"><input type="search" name="q" aria-label="記事をさがす" placeholder="記事をさがす" autocomplete="off"><button type="submit">検索</button></form>
 <nav aria-label="サイト内メニュー"><a href="index.html" aria-current="page">トップ</a><a href="about.html">運営者情報</a><a href="policy.html">制作ポリシー</a><a href="contact.html">お問い合わせ</a></nav>
 </div></header>
 <main id="main"><div class="wrap">
@@ -31,7 +32,25 @@
 <p id="q-msg" class="meta" aria-live="polite"></p>
 </form>
 <ul class="latest">
-<li data-keywords="電源タップ 延長コード USB Type-C 雷ガード コンセント 差し込み 固い スイッチ 故障 タワー 木目 回転 壁掛け">
+<li data-keywords="マウスパッド リストレスト 一体型 手首 クッション 低反発 ゲル 滑り止め デスクワーク">
+<time datetime="2026-12-11">2026年12月11日</time>
+<div>
+<h3><a href="articles/mouse-pad.html">マウスパッド(リストレスト付き)を口コミ評価で比較</a></h3>
+<p>楽天市場の5商品は、評価が4.42〜4.61。星3以下の割合は約4%〜11%。低評価で挙がったのは、クッションの硬さ・高さ、色味の差、耐久性でした。</p>
+</div>
+</li><li data-keywords="モバイルバッテリー 10000mAh 軽量 小型 ケーブル内蔵 PSE 機内持ち込み 防災 スマホ">
+<time datetime="2026-12-11">2026年12月11日</time>
+<div>
+<h3><a href="articles/mobile-battery.html">モバイルバッテリー(10000mAh)を口コミ評価で比較</a></h3>
+<p>楽天市場の6商品は、評価が4.27〜4.62。星3以下の割合は約4%〜13%。低評価で挙がったのは、重さ・大きさ、充電の不具合、残量の分かりにくさでした。</p>
+</div>
+</li><li data-keywords="ブックスタンド 書見台 本立て 折りたたみ 卓上 レシピ本 読書 勉強 タブレット">
+<time datetime="2026-12-11">2026年12月11日</time>
+<div>
+<h3><a href="articles/book-stand.html">ブックスタンド(書見台)を口コミ評価で比較</a></h3>
+<p>楽天市場の5商品は、評価が4.36〜4.61。星3以下の割合は約5%〜12%。低評価で目立ったのは、厚い本・重い本の安定性、ページの固定、作りの仕上がりでした。</p>
+</div>
+</li><li data-keywords="電源タップ 延長コード USB Type-C 雷ガード コンセント 差し込み 固い スイッチ 故障 タワー 木目 回転 壁掛け">
 <time datetime="2026-12-11">2026年12月11日</time>
 <div>
 <h3><a href="articles/power-strip.html">USB付き電源タップを口コミ評価で比較</a></h3>
@@ -171,6 +190,7 @@ function run(){
   });
   msg.textContent=words.length?(n?n+'件の記事が見つかりました。':'見つかりませんでした。別の言葉でお試しください。'):'';
 }
+var hq=document.querySelector('.hsearch input');var m=/[?&]q=([^&#]*)/.exec(location.search);if(m){try{q.value=decodeURIComponent(m[1].replace(/\+/g,' '));}catch(e){}if(hq){hq.value=q.value;}run();}
 q.addEventListener('input',run);
 document.getElementById('q-form').addEventListener('submit',function(e){e.preventDefault();run();});
 })();
