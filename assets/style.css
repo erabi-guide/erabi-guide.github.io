@@ -221,6 +221,7 @@ details.method ul{margin:0;padding:1rem 1rem 1rem 2.25rem;font-size:.9rem;color:
   body{font-size:1rem}
   .table-wrap:has(.cmp){overflow:visible;border-left:0;border-right:0}
   .table-wrap table.cmp{min-width:0;display:block}
+  .cmp caption{display:block;width:100%;padding:.7rem .25rem .4rem}
   .cmp thead{position:absolute;left:-999px;width:1px;overflow:hidden}
   .cmp tbody{display:block}
   .cmp tr{display:grid;grid-template-columns:2rem 1fr 1fr;gap:.45rem .75rem;padding:.9rem .25rem;border-bottom:1px solid var(--line)}
