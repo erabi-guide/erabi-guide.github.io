@@ -8,6 +8,7 @@
 <title>選び方ガイド|口コミは、点数より低評価の中身で選ぶ</title>
 <meta name="description" content="販売サイトの口コミ評価と、低評価レビューで多い不満を、調査日つきで整理して比べるサイトです。">
 <link rel="stylesheet" href="assets/style.css">
+<style>.latest-wrap.collapsed .latest li:nth-child(n+4){display:none}.more{margin:1.25rem 0 0;text-align:center}.more[hidden]{display:none}.more button{font:inherit;font-size:.9375rem;padding:.7rem 1.6rem;border:1px solid var(--line-strong);background:var(--white);color:var(--ink);cursor:pointer}.more button:hover{border-color:var(--accent);color:var(--accent)}.more button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}</style>
 </head>
 <body>
 <a class="skip" href="#main">本文へ移動</a>
@@ -31,6 +32,7 @@
 <input id="q" type="search" placeholder="例:ヘッドセット、巻き癖、認識しない" autocomplete="off">
 <p id="q-msg" class="meta" aria-live="polite"></p>
 </form>
+<div class="latest-wrap collapsed" id="latest-wrap">
 <ul class="latest">
 <li data-keywords="大根おろし おろし器 おろし金 大根おろし器 燕三条 ステンレス 陶器">
 <time datetime="2026-12-13">2026年12月13日</time>
@@ -592,6 +594,8 @@
 </div>
 </li>
 </ul>
+</div>
+<p class="more"><button type="button" id="more-btn" aria-controls="latest-wrap"></button></p>
 
 <h2>このサイトの比べ方</h2>
 <ul class="principles">
@@ -618,7 +622,7 @@
 var q=document.getElementById('q');
 if(!q){return;}
 var items=[].slice.call(document.querySelectorAll('.latest li'));
-var msg=document.getElementById('q-msg');
+var msg=document.getElementById('q-msg');var wrap=document.getElementById('latest-wrap');var btn=document.getElementById('more-btn');var expanded=false;
 function norm(s){return (s||'').normalize('NFKC').toLowerCase();}
 function run(){
   var words=norm(q.value).split(/\s+/).filter(Boolean);
@@ -629,10 +633,15 @@ function run(){
     li.hidden=!ok;
     if(ok){n++;}
   });
+  wrap.classList.toggle('collapsed',!(words.length>0||expanded));
+  btn.parentNode.hidden=words.length>0;
+  btn.textContent=expanded?'最新の3件だけ表示する':'すべての記事を見る('+items.length+'件)';
   msg.textContent=words.length?(n?n+'件の記事が見つかりました。':'見つかりませんでした。別の言葉でお試しください。'):'';
 }
 var hq=document.querySelector('.hsearch input');var m=/[?&]q=([^&#]*)/.exec(location.search);if(m){try{q.value=decodeURIComponent(m[1].replace(/\+/g,' '));}catch(e){}if(hq){hq.value=q.value;}run();}
 q.addEventListener('input',run);
+btn.addEventListener('click',function(){expanded=!expanded;run();});
+run();
 document.getElementById('q-form').addEventListener('submit',function(e){e.preventDefault();run();});
 })();
 </script>
