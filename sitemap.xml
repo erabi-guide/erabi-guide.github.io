@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://erabi-guide.github.io/</loc></url>
   <url><loc>https://erabi-guide.github.io/about.html</loc></url>
+  <url><loc>https://erabi-guide.github.io/contact.html</loc></url>
+  <url><loc>https://erabi-guide.github.io/policy.html</loc></url>
+  <url><loc>https://erabi-guide.github.io/privacy.html</loc></url>
+  <url><loc>https://erabi-guide.github.io/category-kitchen-tools.html</loc></url>
+  <url><loc>https://erabi-guide.github.io/category-kitchen-appliance.html</loc></url>
+  <url><loc>https://erabi-guide.github.io/category-home-appliance.html</loc></url>
+  <url><loc>https://erabi-guide.github.io/category-beauty.html</loc></url>
+  <url><loc>https://erabi-guide.github.io/category-sleep.html</loc></url>
+  <url><loc>https://erabi-guide.github.io/category-winter.html</loc></url>
+  <url><loc>https://erabi-guide.github.io/category-pc-desk.html</loc></url>
+  <url><loc>https://erabi-guide.github.io/category-phone-audio.html</loc></url>
+  <url><loc>https://erabi-guide.github.io/category-bags-travel.html</loc></url>
+  <url><loc>https://erabi-guide.github.io/category-daily.html</loc></url>
+  <url><loc>https://erabi-guide.github.io/category-exercise.html</loc></url>
   <url><loc>https://erabi-guide.github.io/articles/auto-soap-dispenser.html</loc></url>
   <url><loc>https://erabi-guide.github.io/articles/blanket.html</loc></url>
   <url><loc>https://erabi-guide.github.io/articles/bluelight-glasses.html</loc></url>
@@ -12,7 +27,9 @@
   <url><loc>https://erabi-guide.github.io/articles/cable-box.html</loc></url>
   <url><loc>https://erabi-guide.github.io/articles/circulator.html</loc></url>
   <url><loc>https://erabi-guide.github.io/articles/claw-hair-clip.html</loc></url>
+  <url><loc>https://erabi-guide.github.io/articles/cooking-chopsticks.html</loc></url>
   <url><loc>https://erabi-guide.github.io/articles/cutting-board.html</loc></url>
+  <url><loc>https://erabi-guide.github.io/articles/daikon-grater.html</loc></url>
   <url><loc>https://erabi-guide.github.io/articles/desk-cushion.html</loc></url>
   <url><loc>https://erabi-guide.github.io/articles/desk-footrest.html</loc></url>
   <url><loc>https://erabi-guide.github.io/articles/desk-heater.html</loc></url>
@@ -33,6 +50,7 @@
   <url><loc>https://erabi-guide.github.io/articles/hair-dryer.html</loc></url>
   <url><loc>https://erabi-guide.github.io/articles/hair-iron.html</loc></url>
   <url><loc>https://erabi-guide.github.io/articles/hand-blender.html</loc></url>
+  <url><loc>https://erabi-guide.github.io/articles/hand-coffee-mill.html</loc></url>
   <url><loc>https://erabi-guide.github.io/articles/hand-warmer.html</loc></url>
   <url><loc>https://erabi-guide.github.io/articles/haramaki.html</loc></url>
   <url><loc>https://erabi-guide.github.io/articles/hdmi-cable.html</loc></url>
@@ -49,6 +67,7 @@
   <url><loc>https://erabi-guide.github.io/articles/leg-warmer.html</loc></url>
   <url><loc>https://erabi-guide.github.io/articles/long-shoehorn.html</loc></url>
   <url><loc>https://erabi-guide.github.io/articles/lumbar-cushion.html</loc></url>
+  <url><loc>https://erabi-guide.github.io/articles/measuring-cup.html</loc></url>
   <url><loc>https://erabi-guide.github.io/articles/mobile-battery.html</loc></url>
   <url><loc>https://erabi-guide.github.io/articles/mobile-monitor.html</loc></url>
   <url><loc>https://erabi-guide.github.io/articles/mouse-pad.html</loc></url>
@@ -58,6 +77,7 @@
   <url><loc>https://erabi-guide.github.io/articles/nitrile-gloves.html</loc></url>
   <url><loc>https://erabi-guide.github.io/articles/oil-pot.html</loc></url>
   <url><loc>https://erabi-guide.github.io/articles/oven-toaster.html</loc></url>
+  <url><loc>https://erabi-guide.github.io/articles/peeler.html</loc></url>
   <url><loc>https://erabi-guide.github.io/articles/phone-card-reader.html</loc></url>
   <url><loc>https://erabi-guide.github.io/articles/phone-ring.html</loc></url>
   <url><loc>https://erabi-guide.github.io/articles/phone-stand.html</loc></url>
@@ -78,9 +98,10 @@
   <url><loc>https://erabi-guide.github.io/articles/stretch-pole.html</loc></url>
   <url><loc>https://erabi-guide.github.io/articles/training-tube.html</loc></url>
   <url><loc>https://erabi-guide.github.io/articles/travel-compression-pouch.html</loc></url>
+  <url><loc>https://erabi-guide.github.io/articles/tweezers.html</loc></url>
+  <url><loc>https://erabi-guide.github.io/articles/usbc-cable.html</loc></url>
   <url><loc>https://erabi-guide.github.io/articles/usb-charger.html</loc></url>
   <url><loc>https://erabi-guide.github.io/articles/usb-hub.html</loc></url>
-  <url><loc>https://erabi-guide.github.io/articles/usbc-cable.html</loc></url>
   <url><loc>https://erabi-guide.github.io/articles/wearable-blanket.html</loc></url>
   <url><loc>https://erabi-guide.github.io/articles/webcam.html</loc></url>
   <url><loc>https://erabi-guide.github.io/articles/winter-gloves.html</loc></url>
@@ -89,8 +110,4 @@
   <url><loc>https://erabi-guide.github.io/articles/wireless-mouse.html</loc></url>
   <url><loc>https://erabi-guide.github.io/articles/wristrest.html</loc></url>
   <url><loc>https://erabi-guide.github.io/articles/yoga-mat.html</loc></url>
-  <url><loc>https://erabi-guide.github.io/contact.html</loc></url>
-  <url><loc>https://erabi-guide.github.io/</loc></url>
-  <url><loc>https://erabi-guide.github.io/policy.html</loc></url>
-  <url><loc>https://erabi-guide.github.io/privacy.html</loc></url>
 </urlset>
