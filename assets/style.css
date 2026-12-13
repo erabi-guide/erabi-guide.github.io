@@ -253,3 +253,17 @@ details.method ul{margin:0;padding:1rem 1rem 1rem 2.25rem;font-size:.9rem;color:
   .principles{grid-template-columns:1fr;gap:1rem}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+
+/* パンくず・カテゴリ */
+.crumb{margin:0 0 1rem;font-size:.8125rem;color:var(--sub)}
+.crumb ol{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:.2rem .5rem}
+.crumb li{margin:0;padding:0;background:none}
+.crumb li+li::before{content:"\203A";margin-right:.5rem;color:var(--sub)}
+.crumb a{color:var(--sub);text-decoration:underline}
+.crumb a:hover{color:var(--accent)}
+.cats{list-style:none;margin:0 0 2.5rem;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(15rem,1fr));gap:.6rem}
+.cats li{margin:0;padding:0;background:none;border:0}
+.cats a{display:flex;justify-content:space-between;align-items:baseline;gap:.75rem;padding:.8rem 1rem;border:1px solid var(--line);background:var(--white);color:var(--ink);text-decoration:none;line-height:1.5}
+.cats a:hover{border-color:var(--accent);color:var(--accent)}
+.cats b{font-weight:700;font-size:.9375rem}
+.cats span{color:var(--sub);font-size:.8125rem;white-space:nowrap}
