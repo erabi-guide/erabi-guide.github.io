@@ -295,3 +295,16 @@ details.method ul{margin:0;padding:1rem 1rem 1rem 2.25rem;font-size:.9rem;color:
 .chips li{margin:0;padding:0;background:none;border:0}
 .chips a{display:block;padding:.3rem .7rem;border:1px solid var(--line);background:var(--white);color:var(--ink);text-decoration:none;font-size:.8125rem;line-height:1.5;border-radius:999px}
 .chips a:hover{border-color:var(--accent);color:var(--accent)}
+
+/* カテゴリのプルダウン(初期は折りたたみ) */
+.allcats{border-top:1px solid var(--line)}
+details.ac{margin:0;border-bottom:1px solid var(--line)}
+details.ac summary{display:flex;align-items:center;gap:.6rem;padding:.9rem .25rem;cursor:pointer;list-style:none;font-size:.9375rem}
+details.ac summary::-webkit-details-marker{display:none}
+details.ac summary::after{content:'';width:.55rem;height:.55rem;border-right:2px solid var(--sub);border-bottom:2px solid var(--sub);transform:rotate(45deg);margin:0 .25rem 0 .75rem;flex:none;transition:transform .15s}
+details.ac[open] summary::after{transform:rotate(-135deg)}
+details.ac summary span{margin-left:auto;color:var(--sub);font-size:.8125rem}
+details.ac summary:hover b{color:var(--accent)}
+details.ac summary .ci{width:1.5rem;height:1.5rem;fill:none;stroke:var(--accent);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.acbody{padding:.1rem .25rem 1.1rem}
+.acall{margin:.8rem 0 0;font-size:.8125rem}
