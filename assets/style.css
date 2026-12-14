@@ -315,3 +315,7 @@ details.ac summary .ci{width:1.5rem;height:1.5rem;fill:none;stroke:var(--accent)
 
 /* 価格を目立たせる */
 .price{color:#d6001c;font-size:1.4em;font-weight:700}
+
+.entry-text dd ul{margin:0;padding-left:1.2em}
+.table-wrap th,.table-wrap td{padding-left:8px;padding-right:8px}
+.table-wrap td.num,.table-wrap th.num{width:1%;white-space:nowrap}
