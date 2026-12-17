@@ -9,6 +9,7 @@
 <link rel="stylesheet" href="assets/style.css">
 <!--ga4--><script async src="https://www.googletagmanager.com/gtag/js?id=G-F1GE8QHKKJ"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-F1GE8QHKKJ');</script><!--/ga4-->
+<style>.totop{position:fixed;right:1rem;bottom:1rem;z-index:50;display:none;font:inherit;font-size:.875rem;padding:.7rem 1rem;border:1px solid var(--line-strong);background:var(--white);color:var(--ink);box-shadow:0 2px 8px rgba(0,0,0,.18);cursor:pointer}.totop.show{display:block}.totop:hover{border-color:var(--accent);color:var(--accent)}.totop:focus-visible{outline:2px solid var(--accent);outline-offset:2px}</style>
 </head>
 <body>
 <a class="skip" href="#main">本文へ移動</a>
@@ -358,5 +359,6 @@
 <a href="about.html">運営者情報</a><a href="policy.html">制作ポリシー・PR表記</a><a href="privacy.html">プライバシーポリシー</a><a href="contact.html">お問い合わせ</a>
 <p>&copy; 2026 低評価から選ぶ</p>
 </div></footer>
+<button type="button" class="totop" id="totop" aria-label="ページの先頭へ戻る">↑ 上へ戻る</button><script>(function(){var b=document.getElementById("totop");function s(){b.classList.toggle("show",window.scrollY>600);}window.addEventListener("scroll",s,{passive:true});b.addEventListener("click",function(){window.scrollTo({top:0,behavior:"smooth"});});s();})();</script>
 </body>
 </html>
